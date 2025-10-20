@@ -1,0 +1,264 @@
+{
+  "auth": {
+    "patient": {
+      "login": {
+        "title": "رقم الاتصال",
+        "placeHolder": "الرجاء إدخال رقم الاتصال",
+        "btnTitle": "إرسال الرمز",
+        "btnTitleLoading": "جارٍ إرسال الرمز",
+        "errors": {
+          "validation": {
+            "phone": {
+              "min": "يجب أن يحتوي رقم الهاتف على الأقل على {length} أرقام",
+              "max": "يجب ألا يتجاوز رقم الهاتف {length} أرقام",
+              "startWith09": "يجب أن يبدأ رقم الهاتف بـ 09"
+            }
+          },
+          "sendCodeError": "حدث خطأ أثناء إرسال الرمز!",
+          "networkError": "حدث خطأ في الشبكة"
+        }
+      },
+      "twoFactorAuthentication": {
+        "title": "الرجاء إدخال الرمز المرسل إلى رقم الاتصال {phone}",
+        "resentcodeTitle": "إعادة إرسال الرمز",
+        "changephoneTitle": "تغيير رقم الاتصال",
+        "submitTitle": "تسجيل الدخول",
+        "errors": {
+          "invalidCode": "رمز غير صالح!",
+          "networkError": "خطأ في الشبكة"
+        }
+      }
+    }
+  },
+  "components": {
+    "patient": {
+      "PatientPanel": {
+        "nationalID": "الرقم الوطني",
+        "phoneNumber": "رقم الاتصال",
+        "address": "عنوان",
+        "editBtnTitle": "تعديل"
+      },
+      "SelectPatientModal": {
+        "addBtnTitle": "إضافة"
+      },
+      "PatientFormModal": {
+        "fullName": "الاسم الكامل",
+        "nationalID": "الرقم الوطني",
+        "phoneNumber": "رقم الاتصال",
+        "address": "عنوان",
+        "cancelBtnTitle": "إلغاء",
+        "submitBtnTitile": "إرسال",
+        "errors": {
+          "fullNameMin": "يجب أن يكون الاسم الكامل 3 أحرف على الأقل",
+          "phoneInvalid": "رقم الهاتف غير صالح (التنسيق: 09123456789)",
+          "addressMin": "يجب أن يكون العنوان 5 أحرف على الأقل",
+          "nationalIDInvalid": "يجب أن يتكون الرقم الوطني من 10 أرقام"
+        }
+      },
+      "AppointmentDetailModal": {
+        "PatientName": "اسم المريض",
+        "doctorsName": "اسم الطبيب",
+        "appointment": "موعد",
+        "visitTime": "تاريخ الموعد",
+        "visitDate": "وقت الموعد",
+        "regularcheckUp": {
+          "title": "مراجعه دورية",
+          "yes": "نعم",
+          "no": "لا"
+        },
+        "howOften": "كل كم مدة",
+        "amountPaid": "المبلغ المدفوع",
+        "untile": "{day} day {minute} hours until the visit",
+        "btnTitle": "إغلاق",
+        "currencyTit": "تومان"
+      },
+      "AppointmentCard": {
+        "title": "دكتور",
+        "subTitle": "أخصائي",
+        "costTitle": "التكلفة",
+        "currencyTit": "تومان"
+      },
+      "RecommendedDoctorCart": {
+        "btnTitle": "حجز موعد"
+      },
+      "WalletReportModal": {
+        "TotalBalance": "إجمالي الرصيد",
+        "currencyTit": "ریال",
+        "Yearly": "سنويًا",
+        "Monthly": "شهريًا",
+        "Weekly": "أسبوعيًا",
+        "Buy": "شراء",
+        "Charge": "شحن",
+        "Overview": "نظرة عامة"
+      },
+      "AddBalanceModal": {
+        "btnTitle": "سداد",
+        "placeHolder": "Please enter the amount you want"
+      },
+      "PaymentModal": {
+        "ShareOptionsTitle": "مشاركة",
+        "status": {
+          "Success": "تم الدفع بنجاح",
+          "Failed": "فشل الدفع"
+        },
+        "PaymentTime": "وقت الدفع",
+        "ReferenceCode": "رمز التتبع",
+        "ReferenceNumber": "الرقم المرجعي",
+        "Payer": "الجهة الدافعة",
+        "PaymentGateway": "بوابة الدفع",
+        "AmountPaid": "المبلغ المدفوع",
+        "ContinueBtnTitle": "متابعة",
+        "currencyTit": "تومان",
+        "ShareBtnTitle": "مشاركة",
+        "SavetoGalleryBtnTitle": "حفظ في المعرض"
+      }
+    },
+    "shared": {
+      "countDown": {
+        "title": "ثانية"
+      },
+      "WelecomCart": {
+        "welcome": {
+          "prefix": "أهلاً بك يا",
+          "suffix": "!"
+        },
+        "subtitle": "أتمنى لك يومًا جيدًا."
+      },
+      "UserPanel": {
+        "Username": "اسم المستخدم",
+        "Specialty": "التخصص",
+        "nationalID": "الرقم الوطني",
+        "phoneNumber": "رقم الاتصال",
+        "address": "عنوان",
+        "editBtnTitle": "تعديل"
+      }
+    }
+  },
+  "menubar": {
+    "patient": {
+      "home": "المنزل",
+      "salamt": "صحة",
+      "appointment": "موعد",
+      "profile": "شخصي",
+      "logout": "الخروج"
+    }
+
+  },
+  "patient": {
+    "salamt": {
+      "MedicalHistory": {
+        "title": "التاريخ الطبي",
+        "labTitle": "اختبار",
+        "radiologyTitle": "الأشعة",
+        "emptyLabDes": "لم يتم تسجيل أي فحص",
+        "emptyRadiologyDes": "لم يتم تسجيل أي صورة أشعة"
+      },
+      "appointmentHistory": {
+        "title": "المواعيد",
+        "upcomingAppointmentsTitle": "المواعيد القادمة",
+        "pastAppointmentsTitle": "المواعيد السابقة"
+      }
+    },
+    "home": {
+      "DashboardCartTitle": "المواعيد",
+      "SicknessChart": {
+        "SicknessChartTitle": "مخطط الأمراض"
+      },
+      "Wallet": {
+        "WalletTitle": "محفظة",
+        "currencyTit": "تومان",
+        "RechargeBtnTitle": "زيادة الشحن",
+        "ReportBtnTitle": "تقرير"
+      },
+      "TopDoctors": {
+        "TopDoctorsTitle": "أفضل الأطباء",
+        "LeadingDoctors": "الأطباء الرائدون",
+        "ShowAll": "عرض الكل"
+      },
+      "LastVisit": {
+        "LastVisitTitle": "آخر زيارة",
+        "btnTitle": "مشاهدة"
+      },
+      "Calendar": {
+        "CalendarTitle": "تقويم"
+      }
+    },
+    "appointment": {
+      "Doctors": {
+        "FieldsetTitle": "أطباء",
+        "searchTitle": "البحث حسب اسم الطبيب",
+        "AppointmentCardBtnTitle": "حجز موعد"
+      },
+      "FilterMenuBar": {
+        "FieldsetTitle": "تصفية",
+        "clearAll": "مسح الكل",
+        "searchPlaceholders": {
+          "specialty": "البحث عن تخصص",
+          "province": "البحث عن المحافظة أو المدينة"
+        },
+        "SpecialtyType": {
+          "title": "نوع التخصص"
+        },
+        "VisitType": {
+          "title": "نوع الزيارة",
+          "inPerson": "حضوري",
+          "online": "عبر الإنترنت"
+        },
+        "UrgentAppointments": {
+          "title": "مواعيد فورية متاحة",
+          "subTitle": "عرض الأطباء بمواعيد فورية"
+        },
+        "Location": {
+          "title": "موقع مكاني"
+        },
+        "HomeVisitOption": {
+          "title": "خيار الزيارة المنزلية",
+          "subTitle": "نعم"
+        },
+        "HasAncillaryServices": {
+          "title": "يقدم خدمات جانبية"
+        },
+        "UserRating": {
+          "title": "نقاط المستخدمين"
+        },
+        "LanguagesSpoken": {
+          "title": "لغات الطبيب"
+        }
+      },
+      "DoctorPageMoblie": {
+        "title": "دكتور",
+        "inPerson": "حضوريًا",
+        "online": "أونلاين",
+        "RecurringAppointment": "تفعيل الموعد بشكل دوري",
+        "btnTitle": "حجز موعد",
+        "CancelBtnTitle": "إلغاء",
+        "BillingPeriod": {
+          "monthOption": "{count} شهر",
+          "yearOption": "{count} سنة",
+          "monthly": "شهريا",
+          "yearly": "سنويا"
+        },
+        "DetailModalTitle": "الدفع"
+      }
+    }
+  },
+  "LocaleSwitcher": {
+    "label": "عربي",
+    "locale": "{locale, select, fa {الفارسیة} en {إنجليزي} ar{عربي} other {Unknown}}"
+  },
+  "errors": {
+    "fullNameMin": "يجب أن يكون الاسم الكامل 3 أحرف على الأقل",
+    "phoneInvalid": "رقم الهاتف غير صالح (التنسيق: 09123456789)",
+    "addressMin": "يجب أن يكون العنوان 5 أحرف على الأقل",
+    "nationalIDInvalid": "يجب أن يتكون الرقم الوطني من 10 أرقام",
+    "Specialty": "يجب أن يتكون التخصص من حرفين على الأقل"
+  },
+  "support": {
+    "SupportCart": { "Feedback": "تعليقات", "Terms": "السياسات" },
+    "SupportOption": {
+      "ContactSupport": "التواصل مع الدعم الفني",
+      "FrequentlyAskedQuestions": "الأسئلة الشائعة",
+      "SoftwareTutorialVideo": "فيلم تعليمي للبرنامج"
+    }
+  }
+}

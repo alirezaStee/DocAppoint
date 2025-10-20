@@ -1,0 +1,263 @@
+{
+  "auth": {
+    "patient": {
+      "login": {
+        "title": "شماره تماس",
+        "placeHolder": "لطفا شماره تماس را وارد کنید",
+        "btnTitle": "ارسال کد",
+        "btnTitleLoading": "در حال ارسال کد",
+        "errors": {
+          "validation": {
+            "phone": {
+              "min": "شماره تلفن باید حداقل {length} رقم باشد",
+              "max": "شماره تلفن نباید بیشتر از {length} رقم باشد",
+              "startWith09": "شماره تلفن باید با 09 شروع شود"
+            }
+          },
+          "sendCodeError": "خطا در ارسال کد!",
+          "networkError": "خطای شبکه رخ داده است"
+        }
+      },
+      "twoFactorAuthentication": {
+        "title": "لطفا کد ارسال شده به شماره تماس {phone} وارد کنید",
+        "resentcodeTitle": "ارسال مجدد کد",
+        "changephoneTitle": "تغییر شماره تماس",
+        "submitTitle": "ورود",
+        "errors": {
+          "invalidCode": "کد نامعتبر است!",
+          "networkError": "خطای شبکه"
+        }
+      }
+    }
+  },
+  "components": {
+    "patient": {
+      "PatientPanel": {
+        "nationalID": "کدملی",
+        "phoneNumber": "شماره تماس",
+        "address": "آدرس",
+        "editBtnTitle": "ویرایش"
+      },
+      "SelectPatientModal": {
+        "addBtnTitle": "اضافه کردن"
+      },
+      "PatientFormModal": {
+        "fullName": "نام و نام خانوداگی",
+        "nationalID": "کدملی",
+        "phoneNumber": "شماره تماس",
+        "address": "آدرس",
+        "cancelBtnTitle": "انصراف",
+        "submitBtnTitile": "ثبت",
+        "errors": {
+          "fullNameMin": "نام و نام خانوادگی باید حداقل ۳ کاراکتر باشد",
+          "phoneInvalid": "شماره تماس معتبر نیست (فرمت: ۰۹۱۲۳۴۵۶۷۸۹)",
+          "addressMin": "آدرس باید حداقل ۵ کاراکتر باشد",
+          "nationalIDInvalid": "کدملی باید ۱۰ رقم باشد"
+        }
+      },
+      "AppointmentDetailModal": {
+        "PatientName": "نام بیمار",
+        "doctorsName": "نام پزشک",
+        "appointment": "نوبت",
+        "visitTime": "تاریخ مراجعه",
+        "visitDate": "ساعت مراجعه",
+        "regularcheckUp": {
+          "title": "مراجعه به صورت دوره ای",
+          "yes": "بله",
+          "no": "خیر"
+        },
+        "howOften": "چه مدت یک بار",
+        "amountPaid": "مبلغ پرداختی",
+        "untile": "{day} day {minute} hours until the visit",
+        "btnTitle": "بستن",
+        "currencyTit": "تومان"
+      },
+      "AppointmentCard": {
+        "title": "دکتر",
+        "subTitle": "متخصص",
+        "costTitle": "هزینه",
+        "currencyTit": "تومان"
+      },
+      "RecommendedDoctorCart": {
+        "btnTitle": "دریافت نوبت"
+      },
+      "WalletReportModal": {
+        "TotalBalance": "مبلغ کل موجودی",
+        "currencyTit": "ریال",
+        "Yearly": "سالانه",
+        "Monthly": "ماهانه",
+        "Weekly": "هفتگی",
+        "Buy": "خرید",
+        "Charge": "شارژ",
+        "Overview": "نمای کلی"
+      },
+      "AddBalanceModal": {
+        "btnTitle": "پرداخت",
+        "placeHolder": "عدد دلخواه را وارد کنید"
+      },
+      "PaymentModal": {
+        "ShareOptionsTitle": "اشتراک گذاری",
+        "status": {
+          "Success": "پرداخت موفقیت آمیز",
+          "Failed": "پرداخت ناموفق"
+        },
+        "PaymentTime": "زمان پرداخت",
+        "ReferenceCode": "کد پیگیری",
+        "ReferenceNumber": "شماره مرجع ",
+        "Payer": "پرداخت کننده ",
+        "PaymentGateway": "درگاه پرداخت",
+        "AmountPaid": "مبلغ پرداختی",
+        "ContinueBtnTitle": "ادامه",
+        "currencyTit": "تومان",
+        "ShareBtnTitle": "اشتراک گذاری",
+        "SavetoGalleryBtnTitle": "ذخیره در گالری"
+      }
+    },
+    "shared": {
+      "countDown": {
+        "title": "ثانیه"
+      },
+      "WelecomCart": {
+        "welcome": {
+          "prefix": "جناب",
+          "suffix": "خوش آمدید !"
+        },
+        "subtitle": "روز خوبی رو برای شما آرزو میکنم"
+      },
+      "UserPanel": {
+        "Username": "نام کاربری ",
+        "Specialty": "تخصص ",
+        "nationalID": "کدملی",
+        "phoneNumber": "شماره تماس",
+        "address": "آدرس",
+        "editBtnTitle": "ویرایش"
+      }
+    }
+  },
+  "menubar": {
+    "patient": {
+      "home": "خانه",
+      "salamt": "سلامت",
+      "appointment": "نوبت",
+      "profile": "پروفایل",
+      "logout": "خروج"
+    }
+  },
+  "patient": {
+    "salamt": {
+      "MedicalHistory": {
+        "title": "سوابق پزشکی",
+        "labTitle": "آزمایش",
+        "radiologyTitle": "رادیولوژی",
+        "emptyLabDes": "هیچ آزمایشی ثبت نشده است",
+        "emptyRadiologyDes": "هیچ تصویر رادیولوژی ثبت نشده است"
+      },
+      "appointmentHistory": {
+        "title": "نوبت‌ها",
+        "upcomingAppointmentsTitle": "نوبت های آینده",
+        "pastAppointmentsTitle": "نوبت های گذشته"
+      }
+    },
+    "home": {
+      "DashboardCartTitle": "ویزیت ها",
+      "SicknessChart": {
+        "SicknessChartTitle": "نمودار بیماری ها"
+      },
+      "Wallet": {
+        "WalletTitle": "کیف پول",
+        "currencyTit": "تومان",
+        "RechargeBtnTitle": "افزایش شارژ",
+        "ReportBtnTitle": "گزارش "
+      },
+      "TopDoctors": {
+        "TopDoctorsTitle": "پزشکان برتر",
+        "LeadingDoctors": "پزشکان برتر",
+        "ShowAll": "نمایش همه "
+      },
+      "LastVisit": {
+        "LastVisitTitle": "آخرین مراجعه",
+        "btnTitle": "مشاهده"
+      },
+      "Calendar": {
+        "CalendarTitle": "تقويم"
+      }
+    },
+    "appointment": {
+      "Doctors": {
+        "FieldsetTitle": "پزشکان",
+        "searchTitle": "جستجو بر اساس نام پزشک",
+        "AppointmentCardBtnTitle": "دریافت نوبت"
+      },
+      "FilterMenuBar": {
+        "FieldsetTitle": "فیلتر",
+        "clearAll": "پاک‌سازی همه",
+        "searchPlaceholders": {
+          "specialty": "جستجو تخصص",
+          "province": "جستجوی استان یا شهر"
+        },
+        "SpecialtyType": {
+          "title": "نوع تخصص"
+        },
+        "VisitType": {
+          "title": "نوع ویزیت",
+          "inPerson": "حضوری",
+          "online": "آنلاین"
+        },
+        "UrgentAppointments": {
+          "title": "دارای نوبت فوری",
+          "subTitle": "نمایش پزشکان با نوبت فوری"
+        },
+        "Location": {
+          "title": "موقعیت مکانی"
+        },
+        "HomeVisitOption": {
+          "title": "امکان ویزیت در منزل",
+          "subTitle": "بله"
+        },
+        "HasAncillaryServices": {
+          "title": "دارای خدمات جانبی"
+        },
+        "UserRating": {
+          "title": "امتیاز کاربران"
+        },
+        "LanguagesSpoken": {
+          "title": "زبان‌های پزشک"
+        }
+      },
+      "DoctorPageMoblie": {
+        "title": "دکتر",
+        "inPerson": "حضوری",
+        "online": "آنلاین",
+        "RecurringAppointment": "فعال کردن نوبت به صورت دوره ای",
+        "btnTitle": "رزرو نوبت",
+        "CancelBtnTitle": "انصراف",
+        "BillingPeriod": {
+          "monthly": "ماهانه",
+          "yearly": "سالانه",
+          "monthOption": "ماه {count}",
+          "yearOption": "سال {count}"
+        },
+        "DetailModalTitle": "پرداخت"
+      }
+    }
+  },
+  "LocaleSwitcher": {
+    "label": "فارسی",
+    "locale": "{locale, select, fa {فارسی} en {انگلیسی} ar{عربی} other {Unknown}}"
+  },
+  "errors": {
+    "fullNameMin": "نام و نام خانوادگی باید حداقل ۳ کاراکتر باشد",
+    "phoneInvalid": "شماره تماس معتبر نیست (فرمت: ۰۹۱۲۳۴۵۶۷۸۹)",
+    "addressMin": "آدرس باید حداقل ۵ کاراکتر باشد",
+    "nationalIDInvalid": "کدملی باید ۱۰ رقم باشد",
+    "Specialty": "تخصص حداقل باید ۲ کاراکتر باشد"
+  },
+  "support": {
+    "SupportCart": { "Feedback": "نظرات", "Terms": "قوانین" },
+    "SupportOption": {
+      "ContactSupport": "ارتباط با پشتیبانی",
+      "FrequentlyAskedQuestions": "سوالات پرتکرار",
+      "SoftwareTutorialVideo": "فیلم آموزش نرم افزار"
+    }
+  }
+}

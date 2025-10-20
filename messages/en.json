@@ -1,0 +1,264 @@
+{
+  "auth": {
+    "patient": {
+      "login": {
+        "title": "Phone number",
+        "placeHolder": "Please enter the phone number",
+        "btnTitle": "Send code",
+        "btnTitleLoading": "Sending code",
+        "errors": {
+          "validation": {
+            "phone": {
+              "min": "Phone must be at least {length} characters",
+              "max": "Phone cannot exceed {length} characters",
+              "startWith09": "Phone must start with 09"
+            }
+          },
+          "sendCodeError": "Error sending code!",
+          "networkError": "Network error occurred"
+        }
+      },
+      "twoFactorAuthentication": {
+        "title": "Please enter the code sent to the phone number {phone}",
+        "resentcodeTitle": "Resend code",
+        "changephoneTitle": "Change phone number",
+        "submitTitle": "Login",
+        "errors": {
+          "invalidCode": "Invalid code!",
+          "networkError": "Network error"
+        }
+      }
+    }
+  },
+  "components": {
+    "patient": {
+      "PatientPanel": {
+        "nationalID": "National ID",
+        "phoneNumber": "Phone Number",
+        "address": "Address",
+        "editBtnTitle": "Edit"
+      },
+      "SelectPatientModal": {
+        "addBtnTitle": "Add"
+      },
+      "PatientFormModal": {
+        "fullName": "Full Name",
+        "nationalID": "National ID",
+        "phoneNumber": "Phone Number",
+        "address": "Address",
+        "cancelBtnTitle": "Cancel",
+        "submitBtnTitile": "Submit",
+        "errors": {
+          "fullNameMin": "First name and last name must be at least 3 characters long",
+          "phoneInvalid": "Invalid phone number (format: 09123456789)",
+          "addressMin": "Address must be at least 5 characters",
+          "nationalIDInvalid": "National ID must be 10 digits"
+        }
+      },
+      "AppointmentDetailModal": {
+        "PatientName": "Patient Name",
+        "doctorsName": "Doctor's Name",
+        "appointment": "Appointment",
+        "visitTime": "Visit Time",
+        "visitDate": "Visit Date",
+        "regularcheckUp": {
+          "title": "Regular check-up",
+          "yes": "yes",
+          "no": "no"
+        },
+        "howOften": "How often",
+        "amountPaid": "Amount Paid",
+        "untile": "{day} day {minute} hours until the visit",
+        "btnTitle": "Close",
+        "currencyTit": "Tomans"
+      },
+      "AppointmentCard": {
+        "title": "Dr.",
+        "subTitle": "",
+        "costTitle": "Cost",
+        "currencyTit": "Tomans"
+      },
+      "RecommendedDoctorCart": {
+        "btnTitle": "Get Appointment"
+      },
+      "WalletReportModal": {
+        "TotalBalance": "Total Balance",
+        "currencyTit": "IRR",
+        "Yearly": "Yearly",
+        "Monthly": "Monthly",
+        "Weekly": "Weekly",
+        "Buy": "Buy",
+        "Charge": "Charge",
+        "Overview": "Overview"
+      },
+      "AddBalanceModal": {
+        "btnTitle": "Payment",
+        "placeHolder": "Please enter the amount you want"
+      },
+      "PaymentModal": {
+        "ShareOptionsTitle": "Sharing",
+        "status": {
+          "Success": " Payment Successful",
+          "Failed": "Payment Failed"
+        },
+        "PaymentTime": "Payment Time",
+        "ReferenceCode": "Reference Code",
+        "ReferenceNumber": "Reference Number",
+        "Payer": "Payer",
+        "PaymentGateway": "Payment Gateway",
+        "AmountPaid": "Amount Paid",
+        "ContinueBtnTitle": " Continue",
+        "currencyTit": "IRR",
+        "ShareBtnTitle": "Share",
+        "SavetoGalleryBtnTitle": " Save to Gallery"
+      }
+    },
+    "shared": {
+      "countDown": {
+        "title": "seconds"
+      },
+      "WelecomCart": {
+        "welcome": {
+          "prefix": "Welcome",
+          "suffix": "!"
+        },
+        "subtitle": "I wish you a good day."
+      },
+      "UserPanel": {
+        "Username": "Username",
+        "Specialty": "Specialty",
+        "nationalID": "National ID",
+        "phoneNumber": "Phone Number",
+        "address": "Address",
+        "editBtnTitle": "Edit"
+      }
+    }
+  },
+  "menubar": {
+    "patient": {
+      "home": "Home",
+      "salamt": "Health",
+      "appointment": "Appoint",
+      "profile": "Profile",
+      "logout": "Exit"
+    }
+
+  },
+  "patient": {
+    "salamt": {
+      "MedicalHistory": {
+        "title": "Medical History",
+        "labTitle": "Lab",
+        "radiologyTitle": "Radiology",
+        "emptyLabDes": "No tests have been recorded",
+        "emptyRadiologyDes": "No radiology images have been recorded"
+      },
+      "appointmentHistory": {
+        "title": "Appointments",
+        "upcomingAppointmentsTitle": "Upcoming appointments",
+        "pastAppointmentsTitle": "Past appointments"
+      }
+    },
+    "home": {
+      "DashboardCartTitle": "Visits",
+      "SicknessChart": {
+        "SicknessChartTitle": "Sickness Chart"
+      },
+      "Wallet": {
+        "WalletTitle": "Wallet",
+        "currencyTit": "IRR",
+        "RechargeBtnTitle": "Recharge",
+        "ReportBtnTitle": "Report"
+      },
+      "TopDoctors": {
+        "TopDoctorsTitle": "Top Doctors",
+        "LeadingDoctors": "Leading Doctors",
+        "ShowAll": "Show All"
+      },
+      "LastVisit": {
+        "LastVisitTitle": "Last Visit",
+        "btnTitle": "View"
+      },
+      "Calendar": {
+        "CalendarTitle": "Calendar"
+      }
+    },
+    "appointment": {
+      "Doctors": {
+        "FieldsetTitle": "Doctors",
+        "searchTitle": "Search by Doctor's Name",
+        "AppointmentCardBtnTitle": "Get"
+      },
+      "FilterMenuBar": {
+        "FieldsetTitle": "Filter",
+        "clearAll": "clear All",
+        "searchPlaceholders": {
+          "specialty": "Search Specialty",
+          "province": "Search by province or city"
+        },
+        "SpecialtyType": {
+          "title": "Specialty Type"
+        },
+        "VisitType": {
+          "title": "Visit Type",
+          "inPerson": "in Person",
+          "online": "Online"
+        },
+        "UrgentAppointments": {
+          "title": "Urgent Appointments",
+          "subTitle": "Show doctors with immediate appointments"
+        },
+        "Location": {
+          "title": "Location"
+        },
+        "HomeVisitOption": {
+          "title": "Home Visit Option",
+          "subTitle": "yes"
+        },
+        "HasAncillaryServices": {
+          "title": "Has Ancillary Services"
+        },
+        "UserRating": {
+          "title": "User Rating"
+        },
+        "LanguagesSpoken": {
+          "title": "Languages Spoken"
+        }
+      },
+      "DoctorPageMoblie": {
+        "title": "Dr.",
+        "inPerson": "in Person",
+        "online": "Online",
+        "RecurringAppointment": "Activate Recurring Appointment",
+        "btnTitle": " Schedule Appointment",
+        "CancelBtnTitle": "Cancel",
+        "BillingPeriod": {
+          "monthOption": "{count} month",
+          "yearOption": "{count} year",
+          "monthly": "Monthly",
+          "yearly": "Yearly"
+        },
+        "DetailModalTitle": "Pay"
+      }
+    }
+  },
+  "LocaleSwitcher": {
+    "label": "English",
+    "locale": "{locale, select, fa {Persian} en {English} ar{Arabic} other {Unknown}}"
+  },
+  "errors": {
+    "fullNameMin": "First name and last name must be at least 3 characters long",
+    "phoneInvalid": "Invalid phone number (format: 09123456789)",
+    "addressMin": "Address must be at least 5 characters",
+    "nationalIDInvalid": "National ID must be 10 digits",
+    "Specialty": "Specialty must be at least 2 characters"
+  },
+  "support": {
+    "SupportCart": { "Feedback": "Feedback", "Terms": "Terms" },
+    "SupportOption": {
+      "ContactSupport": "Contact Support",
+      "FrequentlyAskedQuestions": "Frequently Asked Questions",
+      "SoftwareTutorialVideo": "Software Tutorial Video"
+    }
+  }
+}
